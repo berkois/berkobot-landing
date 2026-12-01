@@ -30,7 +30,7 @@ def button(url, text, alt=False):
  return f'<a class="button{" secondary" if alt else ""}" href="{e(url,quote=True)}">{e(text)}</a>'
 
 def brand(root):
- return f'<a class="brand" dir="ltr" href="{root}"><img src="/assets/logo-mark.png" width="30" height="38" alt="">BERKOBOT</a>'
+ return f'<a class="brand" dir="ltr" href="{root}"><img src="/assets/berkobot-logo.png" width="182" height="40" alt="Berkobot"></a>'
 
 def heading(title, desc):
  return f'<div class="section-head"><h2>{e(title)}</h2><p>{e(desc)}</p></div>'
@@ -45,7 +45,7 @@ def frame(lang, c, root, route, title, description, main):
  return f'''<!doctype html>
 <html lang="{lang}" dir="{'rtl' if lang=='he' else 'ltr'}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0b17">
-{ROBOTS}<meta name="description" content="{e(description,quote=True)}"><title>{e(title)} | Berkobot</title><link rel="icon" href="/assets/logo-mark.png"><link rel="stylesheet" href="/assets/site.css"><script src="/assets/site.js" defer></script></head>
+{ROBOTS}<meta name="description" content="{e(description,quote=True)}"><title>{e(title)} | Berkobot</title><link rel="icon" type="image/png" sizes="180x180" href="/assets/berkobot-icon.png"><link rel="apple-touch-icon" href="/assets/berkobot-icon.png"><link rel="stylesheet" href="/assets/site.css?v=2"><script src="/assets/site.js" defer></script></head>
 <body><a class="skip" href="#main">{c['skip']}</a>
 <header class="header"><div class="wrap top">{brand(root)}<nav id="navigation" aria-label="{c['menu']}">{nav}</nav>
 <div class="nav-actions"><a class="language" dir="ltr" href="{other}" hreflang="{'en' if lang=='he' else 'he'}" lang="{'en' if lang=='he' else 'he'}" aria-label="{'English' if lang=='he' else 'עברית'}">{'EN' if lang=='he' else 'עב'}</a>{button(prefix+'/contact/',c['cta'])}<button type="button" class="menu" aria-label="{c['menu']}" aria-expanded="false" aria-controls="navigation">{ico('menu')}</button></div></div></header>

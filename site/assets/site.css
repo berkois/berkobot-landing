@@ -21,10 +21,10 @@ h3{font-size:1.18rem}
 .skip{position:fixed;z-index:10;inset-block-start:10px;inset-inline-start:12px;background:var(--orange);color:#241107;padding:8px 14px;transform:translateY(-150%)}
 .skip:focus{transform:translateY(0)}
 .header{border-bottom:1px solid var(--border)}
-.top,.nav-actions,.buttons,.brand{display:flex;gap:12px;align-items:center}
+.top,.nav-actions,.buttons{display:flex;gap:12px;align-items:center}
 .top{height:82px;justify-content:space-between;gap:26px;position:relative}
-.brand{font:bold 22px/1 SiteLatin,Arial,sans-serif;letter-spacing:-.04em;width:fit-content}
-.brand img{object-fit:contain}
+.brand{display:block;width:fit-content;flex-shrink:0}
+.brand img{width:182px;height:auto}
 .top nav{display:flex;gap:30px}
 .top nav a,.footer-links a{color:var(--muted);font-size:.91rem;font-weight:700}
 .top nav a:hover,.footer-links a:hover,.back:hover{color:var(--text)}
@@ -122,7 +122,7 @@ h3{font-size:1.18rem}
 .form-hint{font-size:.85rem;margin-block-start:8px}
 @media(max-width:1060px){.wrap{width:calc(100% - 72px)}.hero{gap:26px}.top nav{gap:17px}.cards:not(.three){grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:780px){
- .wrap{width:calc(100% - 36px)}.top{height:67px;gap:7px}.top .brand{font-size:1.05rem;gap:4px}.top .brand img{width:22px;height:31px}.nav-actions{gap:5px}.top .button{font-size:.75rem;padding:6px 8px;min-height:37px}.language{min-height:37px;padding:0 6px}
+ .wrap{width:calc(100% - 36px)}.top{height:67px;gap:7px}.top .brand img{width:124px;height:auto}.nav-actions{gap:5px}.top .button{font-size:.75rem;padding:6px 8px;min-height:37px}.language{min-height:37px;padding:0 6px}
  .top nav{display:none;position:absolute;inset-block-start:65px;inset-inline:0;z-index:2;flex-direction:column;gap:0;padding:6px;background:#1d1830;border:1px solid var(--border);border-radius:8px}
  .top nav.open{display:flex}.top nav a{padding:9px}.menu{display:inline-flex;min-height:37px;padding:0 6px}.menu .ico{width:17px}
  .hero{grid-template-columns:1fr;gap:24px;padding-block:30px 23px;min-height:0}.hero h1{font-size:clamp(2.3rem,10vw,3.6rem)}.hero-copy>p{font-size:1rem;margin-block:13px 17px}
