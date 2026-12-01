@@ -17,3 +17,10 @@ environment when the public domain is ready. Keep the variable unset in Preview.
 
 The packaged site includes the previous `/product` and `/customers` redirects.
 The `/about` and `/contact` paths are served from their corresponding directories.
+
+Existing legal documents stay at `legal.berkobot.com`. The site links directly to
+those URLs and serves a bilingual overview at `/legal/` and `/en/legal/`.
+For HTML-tag domain verification, use the build variables
+`GOOGLE_SITE_VERIFICATION` and `FACEBOOK_DOMAIN_VERIFICATION` only when the
+provider gives you a code. Existing DNS TXT validation is configured in the DNS
+zone and does not require a build variable.

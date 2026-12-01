@@ -62,3 +62,51 @@ EN = {
  'whatsapp':'Message me on WhatsApp','name':'Name','business':'Business name (optional)','message':'What would you like to solve or build?','send':'Open message in WhatsApp','hint':'WhatsApp opens a draft. You choose whether to send it.',
  'mail_subject':'Berkobot discovery call request','hello':'Hi Israel, I’d like to talk about a solution for my business.','form_hello':'Hi Israel, I’d like to schedule a Berkobot discovery call.','email_link':'Email me','contact':'Contact','privacy':'Privacy','terms':'Terms','delete':'Data deletion','home':'Home','menu':'Menu','skip':'Skip to content','show_demo':'See the demo','meta':'Berkobot · Israel Berko'
 }
+
+HE['lab'] = {
+ 'title':'תפעילו אוטומציה. תראו מה קורה.',
+ 'intro':'בחרו תהליך, הפעילו אותו וראו איך הודעה אחת הופכת לשיחה עם הלקוח ולעדכון במערכת של הצוות.',
+ 'hero_button':'להדליק את המסלול', 'hero_active':'המסלול פעיל', 'hero_link':'נסו אוטומציה',
+ 'run':'להריץ את התהליך', 'again':'להריץ שוב', 'running':'התהליך רץ',
+ 'ready':'מוכן להרצה', 'done':'ההרצה הושלמה',
+ 'waiting':'כאן יופיעו ההודעות כשהתהליך ירוץ.',
+ 'queued':'ממתין', 'active':'בביצוע', 'summary':'רוצים כזה אצלכם?',
+ 'send':'שלחו לי את התהליך בוואטסאפ', 'export':'הורדת דוח הרצה',
+ 'brief':'היי ישראל, ניסיתי את ההדגמה באתר. הייתי רוצה לבנות לעסק שלי תהליך דומה של',
+ 'csv':['שלב','תוצאה'], 'call':'התקשרו אליי'
+}
+EN['lab'] = {
+ 'title':'Run a workflow. Watch what happens.',
+ 'intro':'Pick a workflow and see how one message turns into a conversation for the customer and an update for the team.',
+ 'hero_button':'Power up the workflow', 'hero_active':'Workflow activated', 'hero_link':'Try an automation',
+ 'run':'Run workflow', 'again':'Run again', 'running':'Workflow running',
+ 'ready':'Ready to run', 'done':'Run complete',
+ 'waiting':'Messages will appear here as the workflow runs.',
+ 'queued':'Queued', 'active':'Running', 'summary':'Want this for your business?',
+ 'send':'Send me this workflow on WhatsApp', 'export':'Download run report',
+ 'brief':'Hi Israel, I tried the website demo. I’d like to build a similar workflow for my business:',
+ 'csv':['Step','Result'], 'call':'Call me'
+}
+
+HE['legal'] = {
+ 'title':'פרטיות ותנאי שימוש',
+ 'description':'מסמכי השירות של ברקובוט, מידע על פרטיות והנחיות להגשת בקשת מחיקת נתונים.',
+ 'documents':[
+  'מה ברקובוט אוספת במסגרת שירותי האתר ו־WhatsApp Business, איך היא משתמשת במידע ואילו זכויות עומדות לרשותכם.',
+  'התנאים לשימוש בשירות, לרבות חשבון, תשלומים ואחריות השימוש בפלטפורמת WhatsApp Business.',
+  'איך מגישים בקשה למחיקת נתונים, ואיזה מידע ברקובוט עשויה להידרש לשמור.'
+ ],
+ 'language':'המסמכים באנגלית.',
+ 'demo':'ההדגמה פועלת בדפדפן עם נתוני דוגמה. לחיצה על קישור לוואטסאפ פותחת את השירות של WhatsApp עם טיוטת הודעה.'
+}
+EN['legal'] = {
+ 'title':'Privacy and terms',
+ 'description':'Berkobot’s service documents, privacy information and instructions for requesting data deletion.',
+ 'documents':[
+  'What Berkobot collects through its website and WhatsApp Business services, how it uses that information and what rights you have.',
+  'The terms for using Berkobot’s services, including accounts, payments and responsibilities on WhatsApp Business.',
+  'How to request data deletion and what Berkobot may need to retain.'
+ ],
+ 'language':'',
+ 'demo':'The demo runs in your browser with sample data. Opening a WhatsApp link takes you to WhatsApp with a draft message.'
+}
